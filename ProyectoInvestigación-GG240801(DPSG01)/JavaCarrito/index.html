@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header-tienda">
+    <h1>Tienda de electrónicos</h1>
+</header>
+
+<!-- Aquí script.js insertará los productos -->
+<div class="contenedor-productos"> </div>
+
+<!-- Botón flotante del carrito -->
+<button id="btn-carrito-flotante">
+    <img src="imagenes/carrito.png" class="icono-carrito" alt="Carrito">
+    <span id="total-carrito">0</span>
+</button>
+
+<!-- Modal del carrito -->
+<div id="modal-carrito" class="modal oculto">
+    <div class="modal-contenido">
+        <h3>Carrito de compras</h3>
+    <br>
+        <div id="productos-carrito"></div>
+        <hr>
+        <p id="total-general"><strong>Total:</strong> $0</p>
+
+        <!-- BOTONES ALINEADOS -->
+        <div class="botones-modal">
+            <button id="btn-cerrar">Cerrar carrito</button>
+            <button id="btn-finalizar">Finalizar compra</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
